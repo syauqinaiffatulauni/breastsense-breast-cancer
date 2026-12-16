@@ -7,6 +7,12 @@ BreastSense is a web-based breast cancer classification system developed as a Fi
 
 The main objective of this project is to assist laboratory assistants in obtaining an automated classification result by uploading breast ultrasound images through the web application.
 
+## Demo Video
+
+Watch the BreastSense system demonstration:
+
+[![BreastSense Demo](https://youtu.be/Zw7R4bP1T90?is=eO6yGY4wzX1Zcrho)
+
 ## Project Objectives
 
 - Develop a web-based breast cancer classification system.
@@ -27,9 +33,9 @@ The main objective of this project is to assist laboratory assistants in obtaini
 |---|---|
 | Programming Language | Python, PHP |
 | Deep Learning | CNN, ResNet18 |
-| Web Development | [Your actual framework/technology] |
-| Database | [Your actual database] |
-| Tools | [Your actual development tools] |
+| Web Development | HTML, CSS, JavaScript, PHP |
+| Database | MySQL |
+| Tools | Visual Studio Code, XAMPP, Git, GitHub |
 
 ## System Workflow
 
