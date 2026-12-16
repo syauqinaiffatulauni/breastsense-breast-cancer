@@ -11,7 +11,7 @@ The main objective of this project is to assist laboratory assistants in obtaini
 
 Watch the BreastSense system demonstration:
 
-[![BreastSense Demo](https://youtu.be/Zw7R4bP1T90?is=eO6yGY4wzX1Zcrho)
+[BreastSense Demo](https://youtu.be/Zw7R4bP1T90?is=eO6yGY4wzX1Zcrho)
 
 ## Project Objectives
 
